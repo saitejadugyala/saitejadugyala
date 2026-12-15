@@ -3,7 +3,7 @@
 <h3 align="center">Forward Deployed Engineer | AI Engineer | Full-Stack Developer (Angular · Java · Spring Boot) | Generative AI | Cloud (AWS)</h3>
 
 <p align="center">
-  📍 Toronto, Canada &nbsp;•&nbsp; 5+ years of software development experience
+  📍 Toronto, Canada &nbsp;•&nbsp; 4+ years of software development experience
 </p>
 
 ---
